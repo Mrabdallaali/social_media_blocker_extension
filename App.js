@@ -7,4 +7,4 @@ setInterval(function () {
   document.getElementById("minutes").innerHTML = pad(parseInt(sec / 60, 10));
 }, 1000);
 
-//main files lives....
+//main file 
